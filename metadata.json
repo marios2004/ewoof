@@ -1,0 +1,16 @@
+
+{
+  "name": "Elon Woof",
+  "symbol": "EWOOF",
+  "description": "EWOOF Wish I could have a dog like that, I mean WHO DOESNT!!!",
+  "image": "https://marios2004.github.io/ewoof/EWOOF-logo.png",
+  "properties": {
+    "category": "image",
+    "files": [
+      {
+        "uri": "https://marios2004.github.io/ewoof/EWOOF-logo.png",
+        "type": "image/png"
+      }
+    ]
+  }
+}
