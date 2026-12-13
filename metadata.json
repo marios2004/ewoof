@@ -1,14 +1,18 @@
-
 {
   "name": "Elon Woof",
   "symbol": "EWOOF",
   "description": "EWOOF Wish I could have a dog like that, I mean WHO DOESNT!!!",
-  "image": "https://marios2004.github.io/ewoof/EWOOF-logo.png",
+  "image": "https://ewoofcoin.com/EWOOF-logo.png",
+  "external_url": "https://ewoofcoin.com",
+  "extensions": {
+    "website": "https://ewoofcoin.com",
+    "twitter": "https://x.com/EWOOF_dog"
+  },
   "properties": {
     "category": "image",
     "files": [
       {
-        "uri": "https://marios2004.github.io/ewoof/EWOOF-logo.png",
+        "uri": "https://ewoofcoin.com/EWOOF-logo.png",
         "type": "image/png"
       }
     ]
